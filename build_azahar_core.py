@@ -174,7 +174,7 @@ class AzaharBuilder:
         p = PLATFORMS[platform]
         mvk = MOLTENVK_XCFW / p["mvk"] / "libMoltenVK.a"
         fetch = MOLTENVK_XCFW.parents[2] / "fetch.py"
-        if fetch.is_file():
+        if not mvk.is_file() and fetch.is_file():
             run([sys.executable, str(fetch), "MoltenVK-Static"], verbose=self.verbose)
         if not mvk.exists():
             raise BuildError(f"MoltenVK static slice missing: {mvk}")
