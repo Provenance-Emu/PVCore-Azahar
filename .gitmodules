@@ -1,0 +1,4 @@
+[submodule "azahar"]
+	path = azahar
+	url = https://github.com/Provenance-Emu/azahar.git
+	branch = provenance
