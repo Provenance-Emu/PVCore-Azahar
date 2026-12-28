@@ -193,6 +193,7 @@ let package = Package(
     platforms: [
         .iOS(.v17),
         .tvOS(.v17),
+        .macOS(.v14),
     ],
     products: [
         .library(name: "PVAzahar", targets: ["PVAzahar"]),
